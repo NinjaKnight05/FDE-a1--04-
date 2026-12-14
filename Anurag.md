@@ -87,9 +87,25 @@ A7 > Kinds of requirement
 
 A8 > 
 
+ As a developer, I want a job_cards table so that I can store repairs."
 
+(a) V: no value to a business user; it's a technical task.
+(b) N: it dictates the solution (a table) instead of leaving room to discuss.
+(c) T: a user can't check whether it works.
 
+2. "As a user, I want a fast and easy app so that maintenance is better."
 
+(a) V: "user" is vague and "maintenance is better" isn't tied to a KPI.
+(b) E: the team can't size "fast and easy".
+(c) S: it's too broad to finish in one sprint.
+(d) T: "fast" and "easy" have no pass/fail measure.
+
+3. "As accounts, I want the full Tally integration with all vendor, invoice and payment flows."
+
+(a) I: depends on the Tally partner, who only takes changes in April (Farah).
+(b) E: too big and unclear to estimate.
+(c) S: "all flows" can't fit in one sprint.
+(d) T: there's no clear point where it counts as passed.
 
 A9 > Scrum, Kanban, Ready and Done
  
