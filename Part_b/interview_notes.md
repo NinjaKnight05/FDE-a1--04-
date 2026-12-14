@@ -29,7 +29,7 @@
 **Real need:** They should know which trucks are in the workshop and when they will really be out. The whiteboard already has 3 expected-out dates past. GPS location doesn't show that.
 
 ### (b) Asked for: Service due dates in the system
-**Real need:** One reliable reminder so trucks aren't overdue, replacing the Excel sheet at each depot (Farah).
+**Real need:** One reliable reminder so trucks aren't overdue, replacing the Excel sheet at each depot.
 
 ### (c) Asked for: Drivers upload photos from an app
 **Real need:** The supervisor must know the fault and the truck's history. Reports should be collected and stored by truck number, so the supervisor can see which truck needs which repeat or new service.
