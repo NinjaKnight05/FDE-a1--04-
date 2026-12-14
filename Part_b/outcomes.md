@@ -1,6 +1,17 @@
-B1 >
- (a)[2] Buidling an application for drivers so that they can upload breakdown photos it matters to the business because they have a group on whatsapp with the members of 140 sending photos of breakdown in the chat is hard to tell which problem belongs to which truck and no updation of any already repaired one, and it also cause delay. there is mention of 23 photos was posted just in two hours. so building an application will help. And if we directly added button to the each report for approval from manger it will take less time for a manager to handle the the approvals. the time may fall from 1 to 2 days or can become just some hours or just a day.
+# B1 — Why each request matters to the business
 
- (b) [3] A dashboard with every truck on a map, that tells the off road in red is also matters because it tells when and where the truck is getting off road and how many. mangers and farah can see which trucks are in the workshops and expected out so that VOR (vehicle off road) falls from 4.5 days to less days.
+The number in brackets is the rank the answer gave each request: [1] is the most important and [3] the least.
 
-(c) [1] Yes putting the service dates in the systems will helps the business so that they can counter the overdue dates from 35% to 5% . As mention the due dates, listed trucks in the workshops written on the whiteboard and this method leading more delays.
+## (c) [1] Service due dates in the system
+Putting service due dates in the system helps the business bring overdue services down from 35% to 5%. Today the due dates and the trucks in the workshops are listed on a whiteboard, and this method leads to more delays.
+
+## (a) [2] Application for drivers to upload breakdown photos
+This matters to the business because drivers share breakdown photos in a WhatsApp group of 140 members.
+- In the chat it is hard to tell which problem belongs to which truck.
+- Trucks that have already been repaired are never updated.
+- This causes delays. 23 photos were posted in just two hours.
+
+An application will help. If each report also had an approval button for the manager, approvals would take less time. The wait could fall from 1 to 2 days to a few hours, or about a day.
+
+## (b) [3] Dashboard with every truck on a map, off-road trucks in red
+This also matters because it shows when and where trucks go off road, and how many. Managers and Farah can see which trucks are in the workshops and when they are expected out, so that vehicle off road (VOR) time falls from 4.5 days to fewer days.
