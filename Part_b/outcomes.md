@@ -1,0 +1,6 @@
+B1 >
+ (a)[2] Buidling an application for drivers so that they can upload breakdown photos it matters to the business because they have a group on whatsapp with the members of 140 sending photos of breakdown in the chat is hard to tell which problem belongs to which truck and no updation of any already repaired one, and it also cause delay. there is mention of 23 photos was posted just in two hours. so building an application will help. And if we directly added button to the each report for approval from manger it will take less time for a manager to handle the the approvals. the time may fall from 1 to 2 days or can become just some hours or just a day.
+
+ (b) [3] A dashboard with every truck on a map, that tells the off road in red is also matters because it tells when and where the truck is getting off road and how many. mangers and farah can see which trucks are in the workshops and expected out so that VOR (vehicle off road) falls from 4.5 days to less days.
+
+(c) [1] Yes putting the service dates in the systems will helps the business so that they can counter the overdue dates from 35% to 5% . As mention the due dates, listed trucks in the workshops written on the whiteboard and this method leading more delays.
