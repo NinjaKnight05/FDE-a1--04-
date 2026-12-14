@@ -1,4 +1,5 @@
 # Flowchart
+```mermaid
 flowchart LR
  subgraph DRV["Driver"]
   D1["Fill defect slip (M)"]
@@ -49,7 +50,7 @@ flowchart LR
  A1 -- "does not match (about 30%, Farah)" --> A2
  A2 --> S5 --> G4
  G4 -- "⏱ about 9 days to clear (Neha)" --> A1
-
+```
 Three worst delays
 (1) Truck off road, 4.5 days on average (Farah). Pain point -> VOR and ₹18,000 lost per truck per day.
 
